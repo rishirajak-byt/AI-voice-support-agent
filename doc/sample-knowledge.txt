@@ -1,0 +1,36 @@
+SmartHome Hub - Product Knowledge Base
+
+ABOUT THE PRODUCT
+SmartHome Hub is an AI-powered home automation controller that connects to over 200 smart devices including lights, locks, thermostats, and cameras. Setup takes under 10 minutes using the mobile app on iOS or Android.
+
+PRICING PLANS
+Basic Plan: Free. Supports up to 5 devices, voice control, and basic automation.
+Pro Plan: $9.99 per month. Unlimited devices, AI suggestions, energy reports, and scheduling.
+Business Plan: $29.99 per month. Multi-home support, priority support, API access, and custom branding.
+
+HOW TO SET UP
+1. Download the SmartHome Hub app from the App Store or Google Play.
+2. Plug in the hub and wait for the green light.
+3. Open the app and tap Add New Device.
+4. Follow the on-screen instructions to connect your devices.
+
+COMMON ISSUES AND SOLUTIONS
+Device not connecting: Make sure the device is within 30 feet of the hub. Restart both the device and the hub.
+App crashing: Update the app to the latest version from your app store.
+Slow response time: Check your internet speed. A minimum of 10 Mbps is required for smooth operation.
+Hub not responding: Hold the reset button on the back for 10 seconds until the LED flashes blue, then set it up again.
+Devices going offline: Check if your Wi-Fi password has changed. Re-enter the new password in app settings.
+
+SUPPORT HOURS
+Live chat support is available 24 hours a day, 7 days a week inside the app.
+Phone support is available Monday to Friday from 9 AM to 6 PM Eastern Time.
+Email support: support@smarthomehub.com. Response within 24 hours.
+
+WARRANTY
+All SmartHome Hub devices come with a 2-year limited warranty covering manufacturing defects.
+The warranty does not cover physical damage, water damage, or unauthorized modifications.
+To make a warranty claim, contact support with your order number and a description of the issue.
+
+COMPATIBLE DEVICES
+SmartHome Hub works with Philips Hue, LIFX, Nest, Ring, August Smart Lock, Ecobee, Samsung SmartThings, and over 200 other brands.
+It is compatible with Amazon Alexa, Google Home, and Apple HomeKit.
